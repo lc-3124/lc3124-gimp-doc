@@ -1,0 +1,5 @@
+# 离线 ZIP 超过 Cloudflare Pages 单文件 25 MiB 限制，不入库
+*.zip
+*.crdownload
+.DS_Store
+Thumbs.db
